@@ -1,0 +1,1 @@
+{ "name": "plus-menu-check", "owner": { "name": "local test" }, "plugins": [ { "name": "plus-menu-mod", "source": "./plus-menu-mod", "description": "Throwaway: shows a toast when a session starts." } ] }
